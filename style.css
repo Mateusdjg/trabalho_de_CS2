@@ -1,0 +1,40 @@
+
+/* CABEÇALHO */
+header {
+    font-family: Arial;
+    background-color: #e8a0b5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 10px;
+    width: 95%;
+}
+header img {
+    width: 150px;
+}
+
+header h1 {
+    color: white;
+}
+
+header h4 {
+    color: white;
+}
+
+nav {
+    text-align: left;
+}
+
+nav ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    margin: 10px;
+}
+
+nav a {
+    color: white;
+}
