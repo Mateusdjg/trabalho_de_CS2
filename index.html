@@ -10,20 +10,29 @@
 
 <body>
   <header>
+  <div id="logo">
     <img
-      src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Instituto_Federal_de_Sergipe_-_Marca_Vertical_2015.svg/960px-Instituto_Federal_de_Sergipe_-_Marca_Vertical_2015.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+      src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Instituto_Federal_de_Sergipe_-_Marca_Vertical_2015.svg/960px-Instituto_Federal_de_Sergipe_-_Marca_Vertical_2015.svg.png"
       width="150" alt="Marca Instituto Federal de Sergipe">
+  </div>
+
+  <div id="titulo">
     <h1>Consciência Negra no IFS – Campus Tobias Barreto</h1>
     <h4>História, cultura, resistência e valorização da identidade negra.</h4>
-    <nav>
-      <ol>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#programação">Programação do evento</a></li>
-        <li><a href="#como-foi">Como foi o evento</a></li>
-        <li><a href="#artigos">Artigos</a></li>
-      </ol>
-    </nav>
-  </header>
+  </div>
+
+  <details class="menu-container">
+    <summary class="btn-menu">☰ Menu</summary>
+
+    <ul class="lista-opcoes">
+      <li><a href="#sobre">Início</a></li>
+      <li><a href="#programacao">Programação</a></li>
+      <li><a href="#como-foi">Como foi</a></li>
+      <li><a href="#artigos">Artigos</a></li>
+    </ul>
+  </details>
+</header>
+
 
   <hr>
 
@@ -51,7 +60,7 @@
 
     <hr>
 
-    <section id="programação">
+    <section id="programacao">
       <div>
         <h2>Programação do Evento</h2>
       </div>
@@ -160,64 +169,64 @@
     <hr>
 
     <section id="como-foi">
-    <h2>Como foi o evento?</h2>
+      <h2>Como foi o evento?</h2>
 
-    <h3>1. Palestra – Racismo Estrutural no Brasil</h3>
-    <p>
+      <h3>1. Palestra – Racismo Estrutural no Brasil</h3>
+      <p>
         A palestra ministrada pela professora Margarida Maria Araújo Bispo
         abordou as raízes históricas do racismo, seus impactos na sociedade
         e os desafios para combatê-lo.
-    </p>
+      </p>
 
-    <h3>2. Oficina – Arte e representação da Consciência Negra</h3>
-    <p>
+      <h3>2. Oficina – Arte e representação da Consciência Negra</h3>
+      <p>
         Durante a oficina, foi confeccionado um painel artístico utilizando
         tecidos e recortes coloridos, como forma de expressão e representação
         da Consciência Negra. A atividade proporcionou criatividade,
         participação e reflexão, valorizando a cultura e a identidade negra.
-    </p>
+      </p>
 
-    <h3>3. Oficina – Òri Sergipano</h3>
-    <p>
+      <h3>3. Oficina – Òri Sergipano</h3>
+      <p>
         A atividade apresentou a proposta de valorização das danças e músicas
         afro-sergipanas, destacando a relação entre cultura, identidade
         e ancestralidade.
-    </p>
+      </p>
 
-    <h3>4. Cine Debate – Curtas com Ciência em Foco</h3>
-    <p>
+      <h3>4. Cine Debate – Curtas com Ciência em Foco</h3>
+      <p>
         Foram exibidos curtas-metragens relacionados à temática das mulheres,
         seguidos de um momento de reflexão e debate.
-    </p>
+      </p>
 
-    <h3>5. Oficina – Máscaras e Cultura Africana</h3>
-    <p>
+      <h3>5. Oficina – Máscaras e Cultura Africana</h3>
+      <p>
         Durante a atividade, os participantes confeccionaram máscaras
         artísticas inspiradas em elementos da cultura africana. As produções
         apresentaram diferentes cores, formas e desenhos, valorizando a
         diversidade cultural e a herança africana.
-    </p>
+      </p>
 
-    <h3>6. Oficina – Tambores da Resistência</h3>
-    <p>
+      <h3>6. Oficina – Tambores da Resistência</h3>
+      <p>
         Durante a oficina, os participantes aprenderam sobre o batuque,
         conhecendo e experimentando os ritmos da percussão. A atividade
         destacou a importância da música e dos tambores na preservação
         da cultura, da ancestralidade e da resistência negra.
-    </p>
+      </p>
 
-    <h2>Um momento de aprendizado e valorização</h2>
+      <h2>Um momento de aprendizado e valorização</h2>
 
-    <p>
+      <p>
         A programação proporcionou diferentes formas de conhecer e refletir
         sobre a história e a cultura negra. Por meio das atividades, os
         participantes tiveram contato com discussões sobre racismo estrutural,
         ancestralidade, identidade, resistência e manifestações culturais
         afro-sergipanas.
-    </p>
-    </section>  
+      </p>
+    </section>
 
-      <hr>
+    <hr>
 
     <section id="artigos">
       <div>
@@ -285,34 +294,40 @@
           manifestação liga religião à dança, homenageando São Benedito e Nossa Senhora do Rosário.</p>
       </div>
     </section>
-     <form action="" method="POST">
-        
-        <div>
-            <hr>
+    <form action="" method="POST">
 
-            <label for="mensagem"><h1>Nos conte o que você achou do evento</h1></label>          
-            <label for="nome"><h3>Nome:</h3></label>
-            <input type="text" id="nome" name="nome_usuario" placeholder="Digite seu nome" required>
-        </div>
+      <div>
+        <hr>
 
-        <div>
-            <label for="email"><h3>E-mail:</h3></label>
-            <input type="email" id="email" name="usuario_email" placeholder="exemplo: seu@email.com" required>
-        </div>
+        <label for="mensagem">
+          <h1>Nos conte o que você achou do evento</h1>
+        </label>
+        <label for="nome">
+          <h3>Nome:</h3>
+        </label>
+        <input type="text" id="nome" name="nome_usuario" placeholder="Digite seu nome" required>
+      </div>
 
-        <br>
-        <div>
-           
-            <textarea id="mensagem" name="usuario_msg" rows="4" placeholder="Escreva sua mensagem"></textarea>
-        </div>
+      <div>
+        <label for="email">
+          <h3>E-mail:</h3>
+        </label>
+        <input type="email" id="email" name="usuario_email" placeholder="exemplo: seu@email.com" required>
+      </div>
 
-        
-        <button type="submit">Enviar</button>
+      <br>
+      <div>
+
+        <textarea id="mensagem" name="usuario_msg" rows="4" placeholder="Escreva sua mensagem"></textarea>
+      </div>
+
+
+      <button type="submit">Enviar</button>
     </form>
   </main>
 
   <footer>
-   
+
     <p> IFS 2026 </p>
     <p>CONTATOS</p>
     <hr>

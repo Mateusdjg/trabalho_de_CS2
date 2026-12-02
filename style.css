@@ -1,40 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Rubik+Mono+One&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 /* CABEÇALHO */
 header {
-    font-family: Arial;
-    background-color: #e8a0b5;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin: 10px;
-    width: 95%;
+  font-family: 'Fredoka', Arial, sans-serif;
+  background-color: #02953fc9;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Centraliza logo, título e menu na vertical */
+  padding: 15px 30px;
 }
-header img {
-    width: 150px;
+
+#logo {
+  border-radius: 20px;
+  width: 150px;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.895);
+  display: flex;
+  justify-content: center;
+}
+
+#logo img {
+  max-width: 100%;
+  height: auto;
+}
+
+#titulo {
+  text-align: center;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 20px;
+  padding: 0 20px;
 }
 
 header h1 {
-    color: white;
+  color: white;
+  margin-bottom: 8px;
 }
 
 header h4 {
-    color: white;
+  color: white;
+  font-weight: 400;
 }
 
-nav {
-    text-align: left;
+/* MENU DROPDOWN SEM JAVASCRIPT */
+.menu-container {
+  position: relative;
+  display: inline-block;
 }
 
-nav ol {
-    list-style: none;
-    padding: 0;
-    margin: 0;
+.btn-menu {
+  list-style: none;
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 12px 24px;
+  cursor: pointer;
+  background-color: white;
+  color: #02953f; /* Cor verde combinando com o IFS */
+  display: inline-block;
+  user-select: none;
+  transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
-nav li {
-    margin: 10px;
+/* Tira a setinha padrão no Chrome e Safari */
+.btn-menu::-webkit-details-marker {
+  display: none;
 }
 
-nav a {
-    color: white;
+.btn-menu:hover {
+  background-color: rgb(56, 221, 147);
+  color: white;
+  transform: scale(1.08);
+}
+
+/* Lista de opções que abre ao clicar */
+.lista-opcoes {
+  list-style: none;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  position: absolute;
+  right: 0; /* Alinha a lista pela direita para não cortar fora da tela */
+  min-width: 180px;
+  z-index: 100; /* Garante que o menu fique por cima do restante da página */
+}
+
+.lista-opcoes li {
+  margin-bottom: 6px;
+}
+
+.lista-opcoes li:last-child {
+  margin-bottom: 0;
+}
+
+.lista-opcoes a {
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+  display: block;
+  padding: 8px 14px;
+  border-radius: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.lista-opcoes a:hover {
+  background-color: #02953f;
+  color: white;
 }
