@@ -52,6 +52,7 @@ header h4 {
 .menu-container {
   position: relative;
   display: inline-block;
+
 }
 
 .btn-menu {
@@ -87,7 +88,8 @@ header h4 {
   background-color: white;
   border-radius: 15px;
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
-  position: absolute;
+ 
+  
   right: 0; /* Alinha a lista pela direita para não cortar fora da tela */
   min-width: 180px;
   z-index: 100; /* Garante que o menu fique por cima do restante da página */
@@ -114,4 +116,21 @@ header h4 {
 .lista-opcoes a:hover {
   background-color: #02953f;
   color: white;
+}
+
+
+#sobre{
+  text-align: center;
+  padding: 50px;
+  font-size: large;
+}
+
+#programacao img{
+    margin: 0 auto;
+    margin-left: 700px;
+    margin-bottom: 50px;
+}
+#programacao{
+  text-align: center;
+  
 }
