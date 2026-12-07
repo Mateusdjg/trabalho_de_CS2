@@ -134,3 +134,21 @@ header h4 {
   text-align: center;
   
 }
+
+p {
+  /* Alinhamento */
+  text-align: left; 
+
+  /* Espaçamento entre linhas */
+  line-height: 1.6; 
+
+  /* Evita que palavras grandes vazem para fora da caixa */
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+
+  /* Limita a largura da linha para não cansar a vista */
+  max-width: 65ch; 
+
+  /* Espaçamento entre as linhas */
+  margin-bottom: 15px;
+}
