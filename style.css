@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Rubik+Mono+One&display=swap');
+@import url('https://googleapis.com');
 
 * {
   margin: 0;
@@ -151,4 +152,102 @@ p {
 
   /* Espaçamento entre as linhas */
   margin-bottom: 15px;
+}
+
+form {
+  font-family: 'DM Sans', sans-serif;
+  background-color: white;
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  border-top: 4px solid #2f9e41;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+form hr {
+  border: none;
+  height: 2px;
+  width: 90px;
+  background-color: #2f9e41;
+  margin: 0 0 16px 0;
+  border-radius: 2px;
+}
+
+form h1{
+  font-size: 25px;
+  color: #162b21;
+}
+
+form h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+  color: #094926;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #9e9999;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #0f172a;
+  background-color: #f8fafc;
+  box-sizing: border-box; /* Não deixa o campo passar da borda */
+  transition: all 0.2s ease;
+
+}
+
+/* Permite redimensionar a mensagem apenas na vertical */
+form textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2f9e41;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #237a31; /* Escurece ao passar o mouse */
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #14532d; /* Fundo verde-escuro */
+    color: white; /* Texto branco */
+    text-align: center; /* Centraliza o conteúdo */
+    padding: 20px; /* Espaçamento interno */
+    margin-top: 30px; /* Espaço acima do rodapé */
+}
+
+/* PARÁGRAFOS DO RODAPÉ */
+footer p {
+    margin: 10px 0; /* Espaçamento entre os parágrafos */
+}
+
+/* LINHAS DIVISÓRIAS */
+footer hr {
+    border: 1px solid #86a98c; /* Cor e espessura da linha */
+    width: 80%; /* Largura da linha */
+}
+
+/* LINKS */
+footer a {
+    color: #bbf7d0; /* Cor verde-claro do link */
+    text-decoration: none; /* Remove o sublinhado */
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+footer a:hover {
+    text-decoration: underline; /* Adiciona sublinhado */
 }
