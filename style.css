@@ -120,20 +120,145 @@ header h4 {
 }
 
 
-#sobre{
-  text-align: center;
-  padding: 50px;
-  font-size: large;
+#sobre {
+    text-align: justify;
+    margin: 0 auto;
+    padding: 50px;
+    max-width: 1100px;
+    font-size: large;
 }
 
-#programacao img{
-    margin: 0 auto;
-    margin-left: 700px;
-    margin-bottom: 50px;
+#sobre h2 {
+    text-align: center;
+    margin-bottom: 25px;
 }
-#programacao{
-  text-align: center;
-  
+
+
+
+#programacao {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+#programacao > div:first-of-type {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+
+#programacao img {
+    width: 100% ;
+    max-width: 250px;
+    height: 160px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    
+}
+
+#programacao p {
+    text-align: center;
+    max-width: none;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+#programacao > div:not(:first-child) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#programacao > div:not(:first-child) p {
+    width: 100%;
+    max-width: none;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+#programacao > div:not(:first-child) img {
+    display: block;
+    margin: 0 auto 20px;
+}
+
+#como-foi {
+    padding: 50px;
+    max-width: 1100px;
+    margin: 30px auto;
+    background-color: #f0f8f2;
+    border-radius: 20px;
+    border-top: 6px solid #02953f;
+}
+
+#como-foi h2 {
+    text-align: center;
+    color: #02953f;
+    margin-bottom: 30px;
+}
+
+#como-foi h3 {
+    color: #027a34;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    padding-left: 12px;
+    border-left: 4px solid #02953f;
+}
+
+#como-foi p {
+    text-align: justify;
+    line-height: 1.5;
+    padding: 0 15px;
+}
+ 
+#como-foi p:last-of-type {
+    text-align: justify;
+    max-width: none;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+#como-foi h2:last-of-type {
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 2px solid #b5d8bf;
+}
+
+#artigos {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+#artigos > div:first-child {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#artigos > div:not(:first-child) {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+    background-color: #f0f8f2;
+    border-radius: 15px;
+    border-left: 5px solid #02953f;
+}
+
+#artigos img {
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    
+}
+
+#artigos p {
+    text-align: justify;
+    font-size: 17px;
+    line-height: 1.5;
 }
 
 p {
