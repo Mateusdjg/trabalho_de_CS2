@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Rubik+Mono+One&display=swap');
-@import url('https://googleapis.com');
 
 * {
   margin: 0;
@@ -7,10 +6,14 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 /* CABEÇALHO */
 header {
   font-family: 'Fredoka', Arial, sans-serif;
-  background-color: #02953fc9;
+  background-color: #2e8b55;
   color: white;
   display: flex;
   justify-content: space-between;
@@ -89,8 +92,7 @@ header h4 {
   background-color: white;
   border-radius: 15px;
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
- 
-  
+  position: absolute;
   right: 0; /* Alinha a lista pela direita para não cortar fora da tela */
   min-width: 180px;
   z-index: 100; /* Garante que o menu fique por cima do restante da página */
@@ -350,14 +352,14 @@ form button:hover {
 footer {
     background-color: #14532d; /* Fundo verde-escuro */
     color: white; /* Texto branco */
-    text-align: center; /* Centraliza o conteúdo */
+    margin: 15px auto; /* Centraliza o conteúdo */
     padding: 20px; /* Espaçamento interno */
     margin-top: 30px; /* Espaço acima do rodapé */
 }
 
 /* PARÁGRAFOS DO RODAPÉ */
 footer p {
-    margin: 10px 0; /* Espaçamento entre os parágrafos */
+    margin: 10px auto; /* Espaçamento entre os parágrafos */
 }
 
 /* LINHAS DIVISÓRIAS */
