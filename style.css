@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Rubik+Mono+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
 
 * {
   margin: 0;
@@ -37,7 +38,7 @@ header {
 
 #titulo {
   text-align: center;
-  font-family: 'Fredoka', sans-serif;
+  font-family: 'Oswald', sans-serif;
   font-size: 20px;
   padding: 0 20px;
 }
@@ -52,78 +53,28 @@ header h4 {
   font-weight: 400;
 }
 
-/* MENU DROPDOWN SEM JAVASCRIPT */
-.menu-container {
-  position: relative;
-  display: inline-block;
-
+.menu {
+  display: flex;
+  align-items: center; /* Deixa todos alinhados na mesma linha */
+  gap: 20px; /* Espaço entre cada palavra */
 }
 
-.btn-menu {
-  list-style: none;
-  border-radius: 20px;
-  font-size: 20px;
-  font-weight: 600;
-  padding: 12px 24px;
-  cursor: pointer;
-  background-color: white;
-  color: #02953f; /* Cor verde combinando com o IFS */
-  display: inline-block;
-  user-select: none;
-  transition: transform 0.3s ease, background-color 0.3s ease;
-}
-
-/* Tira a setinha padrão no Chrome e Safari */
-.btn-menu::-webkit-details-marker {
-  display: none;
-}
-
-.btn-menu:hover {
-  background-color: rgb(56, 221, 147);
+/* Estilo dos links */
+.menu a {
   color: white;
-  transform: scale(1.08);
-}
-
-/* Lista de opções que abre ao clicar */
-.lista-opcoes {
-  list-style: none;
-  padding: 10px;
-  margin-top: 10px;
-  background-color: white;
-  border-radius: 15px;
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
-  position: absolute;
-  right: 0; /* Alinha a lista pela direita para não cortar fora da tela */
-  min-width: 180px;
-  z-index: 100; /* Garante que o menu fique por cima do restante da página */
-}
-
-.lista-opcoes li {
-  margin-bottom: 6px;
-}
-
-.lista-opcoes li:last-child {
-  margin-bottom: 0;
-}
-
-.lista-opcoes a {
   text-decoration: none;
-  color: #333;
   font-size: 18px;
-  display: block;
-  padding: 8px 14px;
-  border-radius: 10px;
-  transition: background-color 0.2s ease;
+  font-weight: 600;
+  transition: color 0.2s ease;
 }
 
-.lista-opcoes a:hover {
-  background-color: #02953f;
-  color: white;
+/* Muda de cor ao passar o mouse */
+.menu a:hover {
+  color: #c2fad6;
 }
 
 
 #sobre {
-    text-align: justify;
     margin: 0 auto;
     padding: 50px;
     max-width: 1100px;
@@ -134,55 +85,59 @@ header h4 {
     text-align: center;
     margin-bottom: 25px;
 }
-
-
+/* ESSA PARTE ESTA JUSTIFICANDO O  TEXTO E CENTRALIZANDO*/
+#sobre p {
+    text-align: justify;
+    margin: 0 auto 15px auto; /* Centraliza o bloco de texto na tela */
+}
 
 #programacao {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
     padding: 20px;
 }
 
-#programacao > div:first-of-type {
-    grid-column: 1 / -1;
-    text-align: center;
+#programacao > div:first-child {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #000000;
+  margin-bottom: 10px;
 }
 
-
-#programacao img {
-    width: 100% ;
-    max-width: 250px;
-    height: 160px;
-    object-fit: cover;
-    margin-bottom: 20px;
-    
+/* Estilo dos cartões */
+.card {
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  border-bottom: 4px solid #02953f;
+  text-align: center;
+  transition: transform 0.5s ease;
 }
 
-#programacao p {
-    text-align: center;
-    max-width: none;
-    line-height: 1.6;
-    margin-bottom: 0;
+/* Efeito de subir ao passar o mouse */
+.card:hover {
+  transform: translateY(-5px);
 }
 
-#programacao > div:not(:first-child) {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+/* Imagem dentro do cartão */
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
 }
 
-#programacao > div:not(:first-child) p {
-    width: 100%;
-    max-width: none;
-    text-align: center;
-    line-height: 1.5;
-    margin-bottom: 0;
-}
-
-#programacao > div:not(:first-child) img {
-    display: block;
-    margin: 0 auto 20px;
+/* Texto dentro do cartão */
+.card p {
+  text-align: center;
+  max-width: none;
+  color: #333;
+  margin-bottom: 0;
 }
 
 #como-foi {
@@ -272,7 +227,6 @@ p {
 
   /* Evita que palavras grandes vazem para fora da caixa */
   overflow-wrap: break-word;
-  word-wrap: break-word;
 
   /* Limita a largura da linha para não cansar a vista */
   max-width: 65ch; 
@@ -281,6 +235,7 @@ p {
   margin-bottom: 15px;
 }
 
+/* FORMULARIO */
 form {
   font-family: 'DM Sans', sans-serif;
   background-color: white;
@@ -348,18 +303,19 @@ form button:hover {
   background-color: #237a31; /* Escurece ao passar o mouse */
 }
 
+
 /* RODAPÉ */
 footer {
     background-color: #14532d; /* Fundo verde-escuro */
     color: white; /* Texto branco */
-    margin: 15px auto; /* Centraliza o conteúdo */
+    text-align: center; /* Centraliza o conteúdo */
     padding: 20px; /* Espaçamento interno */
     margin-top: 30px; /* Espaço acima do rodapé */
 }
 
 /* PARÁGRAFOS DO RODAPÉ */
 footer p {
-    margin: 10px auto; /* Espaçamento entre os parágrafos */
+    margin: 10px auto 10px auto; /* Espaçamento entre os parágrafos */
 }
 
 /* LINHAS DIVISÓRIAS */
