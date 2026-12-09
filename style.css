@@ -4,7 +4,7 @@
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+  box-sizing:content-box;
 }
 
 html {
@@ -22,13 +22,22 @@ header {
   padding: 15px 30px;
 }
 
+header h1 {
+  color: white;
+  margin-bottom: 8px;
+}
+
+header h4 {
+  color: white;
+  font-weight: 400;
+}
+
 #logo {
   border-radius: 20px;
   width: 150px;
   padding: 10px;
   background-color: rgba(255, 255, 255, 0.895);
   display: flex;
-  justify-content: center;
 }
 
 #logo img {
@@ -43,15 +52,6 @@ header {
   padding: 0 20px;
 }
 
-header h1 {
-  color: white;
-  margin-bottom: 8px;
-}
-
-header h4 {
-  color: white;
-  font-weight: 400;
-}
 
 .menu {
   display: flex;
@@ -64,40 +64,40 @@ header h4 {
   color: white;
   text-decoration: none;
   font-size: 18px;
-  font-weight: 600;
+  font-weight: bold;
   transition: color 0.2s ease;
 }
 
 /* Muda de cor ao passar o mouse */
 .menu a:hover {
-  color: #c2fad6;
+  color: #02491b;
 }
 
 
 #sobre {
-    margin: 0 auto;
-    padding: 50px;
-    max-width: 1100px;
-    font-size: large;
+  margin: 0 auto;
+  padding: 50px;
+  max-width: 1100px;
+  font-size: large;
 }
 
 #sobre h2 {
-    text-align: center;
-    margin-bottom: 25px;
+  text-align: center;
+  margin-bottom: 25px;
 }
 /* ESSA PARTE ESTA JUSTIFICANDO O  TEXTO E CENTRALIZANDO*/
 #sobre p {
-    text-align: justify;
-    margin: 0 auto 15px auto; /* Centraliza o bloco de texto na tela */
+  text-align: justify;
+  margin: 0 auto 15px auto; /* Centraliza o bloco de texto na tela */
 }
 
 #programacao {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 25px;
-    max-width: 1100px;
-    margin: 40px auto;
-    padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
 }
 
 #programacao > div:first-child {
@@ -112,7 +112,7 @@ header h4 {
   background-color: white;
   border-radius: 15px;
   padding: 20px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
   border-bottom: 4px solid #02953f;
   text-align: center;
   transition: transform 0.5s ease;
@@ -141,96 +141,92 @@ header h4 {
 }
 
 #como-foi {
-    padding: 50px;
-    max-width: 1100px;
-    margin: 30px auto;
-    background-color: #f0f8f2;
-    border-radius: 20px;
-    border-top: 6px solid #02953f;
+  padding: 50px;
+  max-width: 1100px;
+  margin: 30px auto;
+  background-color: #f0f8f2;
+  border-radius: 20px;
+  border-top: 6px solid #02953f;
 }
 
 #como-foi h2 {
-    text-align: center;
-    color: #02953f;
-    margin-bottom: 30px;
+  text-align: center;
+  color: #02953f;
+  margin-bottom: 30px;
 }
 
 #como-foi h3 {
-    color: #027a34;
-    margin-top: 25px;
-    margin-bottom: 10px;
-    padding-left: 12px;
-    border-left: 4px solid #02953f;
+  color: #027a34;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  padding-left: 12px;
+  border-left: 4px solid #02953f;
 }
 
 #como-foi p {
-    text-align: justify;
-    line-height: 1.5;
-    padding: 0 15px;
+  text-align: justify;
+  line-height: 1.5;
+  padding: 0 15px;
 }
  
 #como-foi p:last-of-type {
-    text-align: justify;
-    max-width: none;
-    line-height: 1.7;
-    margin-bottom: 0;
+  text-align: justify;
+  max-width: none;
+  line-height: 1.7;
+  margin-bottom: 0;
 }
 
 #como-foi h2:last-of-type {
-    margin-top: 40px;
-    padding-top: 25px;
-    border-top: 2px solid #b5d8bf;
+  margin-top: 40px;
+  padding-top: 25px;
+  border-top: 2px solid #b5d8bf;
 }
 
 #artigos {
-    padding: 40px;
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
 }
 
 #artigos > div:first-child {
-    text-align: center;
-    margin-bottom: 15px;
+  text-align: center;
+  margin-bottom: 15px;
 }
 
 #artigos > div:not(:first-child) {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-    padding: 20px;
-    background-color: #f0f8f2;
-    border-radius: 15px;
-    border-left: 5px solid #02953f;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px;
+  background-color: #f0f8f2;
+  border-radius: 15px;
+  border-left: 5px solid #02953f;
 }
 
 #artigos img {
-    width: 220px;
-    height: 150px;
-    object-fit: cover;
-    border-radius: 10px;
+  width: 220px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
     
 }
 
 #artigos p {
-    text-align: justify;
-    font-size: 17px;
-    line-height: 1.5;
+  text-align: justify;
+  font-size: 17px;
+  line-height: 1.5;
 }
 
 p {
   /* Alinhamento */
   text-align: left; 
-
   /* Espaçamento entre linhas */
   line-height: 1.6; 
-
   /* Evita que palavras grandes vazem para fora da caixa */
   overflow-wrap: break-word;
-
   /* Limita a largura da linha para não cansar a vista */
   max-width: 65ch; 
-
   /* Espaçamento entre as linhas */
   margin-bottom: 15px;
 }
@@ -245,15 +241,6 @@ form {
   border-radius: 12px;
   border-top: 4px solid #2f9e41;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-}
-
-form hr {
-  border: none;
-  height: 2px;
-  width: 90px;
-  background-color: #2f9e41;
-  margin: 0 0 16px 0;
-  border-radius: 2px;
 }
 
 form h1{
@@ -306,31 +293,25 @@ form button:hover {
 
 /* RODAPÉ */
 footer {
-    background-color: #14532d; /* Fundo verde-escuro */
-    color: white; /* Texto branco */
-    text-align: center; /* Centraliza o conteúdo */
-    padding: 20px; /* Espaçamento interno */
-    margin-top: 30px; /* Espaço acima do rodapé */
+  background-color: #14532d; /* Fundo verde-escuro */
+  color: white; /* Texto branco */
+  text-align: center; /* Centraliza o conteúdo */
+  padding: 20px; /* Espaçamento interno */
+  margin-top: 30px; /* Espaço acima do rodapé */
 }
 
 /* PARÁGRAFOS DO RODAPÉ */
 footer p {
-    margin: 10px auto 10px auto; /* Espaçamento entre os parágrafos */
-}
-
-/* LINHAS DIVISÓRIAS */
-footer hr {
-    border: 1px solid #86a98c; /* Cor e espessura da linha */
-    width: 80%; /* Largura da linha */
+  margin: 10px auto 10px auto; /* Espaçamento entre os parágrafos */
 }
 
 /* LINKS */
 footer a {
-    color: #bbf7d0; /* Cor verde-claro do link */
-    text-decoration: none; /* Remove o sublinhado */
+  color: #bbf7d0; /* Cor verde-claro do link */
+  text-decoration: none; /* Remove o sublinhado */
 }
 
 /* EFEITO AO PASSAR O MOUSE */
 footer a:hover {
-    text-decoration: underline; /* Adiciona sublinhado */
+  text-decoration: underline; /* Adiciona sublinhado */
 }
