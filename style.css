@@ -1,42 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Rubik+Mono+One&display=swap');
-@import url('https://googleapis.com');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
 
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+  box-sizing:content-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 /* CABEÇALHO */
 header {
   font-family: 'Fredoka', Arial, sans-serif;
-  background-color: #02953fc9;
+  background-color: #2e8b55;
   color: white;
   display: flex;
   justify-content: space-between;
   align-items: center; /* Centraliza logo, título e menu na vertical */
   padding: 15px 30px;
-}
-
-#logo {
-  border-radius: 20px;
-  width: 150px;
-  padding: 10px;
-  background-color: rgba(255, 255, 255, 0.895);
-  display: flex;
-  justify-content: center;
-}
-
-#logo img {
-  max-width: 100%;
-  height: auto;
-}
-
-#titulo {
-  text-align: center;
-  font-family: 'Fredoka', sans-serif;
-  font-size: 20px;
-  padding: 0 20px;
 }
 
 header h1 {
@@ -49,111 +32,206 @@ header h4 {
   font-weight: 400;
 }
 
-/* MENU DROPDOWN SEM JAVASCRIPT */
-.menu-container {
-  position: relative;
-  display: inline-block;
-
-}
-
-.btn-menu {
-  list-style: none;
+#logo {
   border-radius: 20px;
-  font-size: 20px;
-  font-weight: 600;
-  padding: 12px 24px;
-  cursor: pointer;
-  background-color: white;
-  color: #02953f; /* Cor verde combinando com o IFS */
-  display: inline-block;
-  user-select: none;
-  transition: transform 0.3s ease, background-color 0.3s ease;
-}
-
-/* Tira a setinha padrão no Chrome e Safari */
-.btn-menu::-webkit-details-marker {
-  display: none;
-}
-
-.btn-menu:hover {
-  background-color: rgb(56, 221, 147);
-  color: white;
-  transform: scale(1.08);
-}
-
-/* Lista de opções que abre ao clicar */
-.lista-opcoes {
-  list-style: none;
+  width: 150px;
   padding: 10px;
-  margin-top: 10px;
-  background-color: white;
-  border-radius: 15px;
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
- 
-  
-  right: 0; /* Alinha a lista pela direita para não cortar fora da tela */
-  min-width: 180px;
-  z-index: 100; /* Garante que o menu fique por cima do restante da página */
+  background-color: rgba(255, 255, 255, 0.895);
+  display: flex;
 }
 
-.lista-opcoes li {
-  margin-bottom: 6px;
+#logo img {
+  max-width: 100%;
+  height: auto;
 }
 
-.lista-opcoes li:last-child {
-  margin-bottom: 0;
-}
-
-.lista-opcoes a {
-  text-decoration: none;
-  color: #333;
-  font-size: 18px;
-  display: block;
-  padding: 8px 14px;
-  border-radius: 10px;
-  transition: background-color 0.2s ease;
-}
-
-.lista-opcoes a:hover {
-  background-color: #02953f;
-  color: white;
-}
-
-
-#sobre{
+#titulo {
   text-align: center;
+  font-family: 'Oswald', sans-serif;
+  font-size: 20px;
+  padding: 0 20px;
+}
+
+
+.menu {
+  display: flex;
+  align-items: center; /* Deixa todos alinhados na mesma linha */
+  gap: 20px; /* Espaço entre cada palavra */
+}
+
+/* Estilo dos links */
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+/* Muda de cor ao passar o mouse */
+.menu a:hover {
+  color: #02491b;
+}
+
+
+#sobre {
+  margin: 0 auto;
   padding: 50px;
+  max-width: 1100px;
   font-size: large;
 }
 
-#programacao img{
-    margin: 0 auto;
-    margin-left: 700px;
-    margin-bottom: 50px;
-}
-#programacao{
+#sobre h2 {
   text-align: center;
-  
+  margin-bottom: 25px;
+}
+/* ESSA PARTE ESTA JUSTIFICANDO O  TEXTO E CENTRALIZANDO*/
+#sobre p {
+  text-align: justify;
+  margin: 0 auto 15px auto; /* Centraliza o bloco de texto na tela */
+}
+
+#programacao {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+#programacao > div:first-child {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+/* Estilo dos cartões */
+.card {
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  border-bottom: 4px solid #02953f;
+  text-align: center;
+  transition: transform 0.5s ease;
+}
+
+/* Efeito de subir ao passar o mouse */
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Imagem dentro do cartão */
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* Texto dentro do cartão */
+.card p {
+  text-align: center;
+  max-width: none;
+  color: #333;
+  margin-bottom: 0;
+}
+
+#como-foi {
+  padding: 50px;
+  max-width: 1100px;
+  margin: 30px auto;
+  background-color: #f0f8f2;
+  border-radius: 20px;
+  border-top: 6px solid #02953f;
+}
+
+#como-foi h2 {
+  text-align: center;
+  color: #02953f;
+  margin-bottom: 30px;
+}
+
+#como-foi h3 {
+  color: #027a34;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  padding-left: 12px;
+  border-left: 4px solid #02953f;
+}
+
+#como-foi p {
+  text-align: justify;
+  line-height: 1.5;
+  padding: 0 15px;
+}
+ 
+#como-foi p:last-of-type {
+  text-align: justify;
+  max-width: none;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+#como-foi h2:last-of-type {
+  margin-top: 40px;
+  padding-top: 25px;
+  border-top: 2px solid #b5d8bf;
+}
+
+#artigos {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+#artigos > div:first-child {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+#artigos > div:not(:first-child) {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px;
+  background-color: #f0f8f2;
+  border-radius: 15px;
+  border-left: 5px solid #02953f;
+}
+
+#artigos img {
+  width: 220px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+    
+}
+
+#artigos p {
+  text-align: justify;
+  font-size: 17px;
+  line-height: 1.5;
 }
 
 p {
   /* Alinhamento */
   text-align: left; 
-
   /* Espaçamento entre linhas */
   line-height: 1.6; 
-
   /* Evita que palavras grandes vazem para fora da caixa */
   overflow-wrap: break-word;
-  word-wrap: break-word;
-
   /* Limita a largura da linha para não cansar a vista */
   max-width: 65ch; 
-
   /* Espaçamento entre as linhas */
   margin-bottom: 15px;
 }
 
+/* FORMULARIO */
 form {
   font-family: 'DM Sans', sans-serif;
   background-color: white;
@@ -163,15 +241,6 @@ form {
   border-radius: 12px;
   border-top: 4px solid #2f9e41;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-}
-
-form hr {
-  border: none;
-  height: 2px;
-  width: 90px;
-  background-color: #2f9e41;
-  margin: 0 0 16px 0;
-  border-radius: 2px;
 }
 
 form h1{
@@ -221,33 +290,28 @@ form button:hover {
   background-color: #237a31; /* Escurece ao passar o mouse */
 }
 
+
 /* RODAPÉ */
 footer {
-    background-color: #14532d; /* Fundo verde-escuro */
-    color: white; /* Texto branco */
-    text-align: center; /* Centraliza o conteúdo */
-    padding: 20px; /* Espaçamento interno */
-    margin-top: 30px; /* Espaço acima do rodapé */
+  background-color: #14532d; /* Fundo verde-escuro */
+  color: white; /* Texto branco */
+  text-align: center; /* Centraliza o conteúdo */
+  padding: 20px; /* Espaçamento interno */
+  margin-top: 30px; /* Espaço acima do rodapé */
 }
 
 /* PARÁGRAFOS DO RODAPÉ */
 footer p {
-    margin: 10px 0; /* Espaçamento entre os parágrafos */
-}
-
-/* LINHAS DIVISÓRIAS */
-footer hr {
-    border: 1px solid #86a98c; /* Cor e espessura da linha */
-    width: 80%; /* Largura da linha */
+  margin: 10px auto 10px auto; /* Espaçamento entre os parágrafos */
 }
 
 /* LINKS */
 footer a {
-    color: #bbf7d0; /* Cor verde-claro do link */
-    text-decoration: none; /* Remove o sublinhado */
+  color: #bbf7d0; /* Cor verde-claro do link */
+  text-decoration: none; /* Remove o sublinhado */
 }
 
 /* EFEITO AO PASSAR O MOUSE */
 footer a:hover {
-    text-decoration: underline; /* Adiciona sublinhado */
+  text-decoration: underline; /* Adiciona sublinhado */
 }
